@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RIVAIS × DSP 2026 · A união que vai marcar gerações</title>
+<meta name="description" content="Liga Rivais Interescolares e Supercopa Desimpedidos juntas em um só evento. Futsal e voleibol, sub-18 e universitária, 19 a 28 de fevereiro de 2027, no Ginásio Islander Sousa, Parauapebas/PA. R$ 12 mil em premiação.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RIVAIS × DSP 2026 · A união que vai marcar gerações">
+<meta property="og:description" content="Duas ligas. Juntas em um só evento. 19 a 28 de fevereiro de 2027 · Ginásio Islander Sousa · Parauapebas/PA.">
+<meta property="og:image" content="og.jpg">
+<meta name="theme-color" content="#A028F0">
+<link rel="stylesheet" href="jota-sites-1.0.css">
+<style>
+:root{
+  --roxo:#A028F0;
+  --roxo-claro:#C040F8;
+  --roxo-escuro:#7800C8;
+  --roxo-fundo:#7000C8;
+  --branco:#F8F8F8;
+}
+body{background:var(--roxo)}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.35;background-image:url("grain.svg")}
+body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(75% 55% at 50% 0%,var(--roxo-claro),transparent 70%),
+    radial-gradient(55% 45% at 100% 45%,#B838F8,transparent 70%),
+    radial-gradient(70% 60% at 0% 100%,var(--roxo-escuro),transparent 72%)}
+main,header,footer,nav{position:relative;z-index:1}
+
+/* formas de fundo */
+.shapes{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.shapes i{position:absolute;display:block;border-radius:50%;background:var(--roxo-escuro);opacity:.5;filter:blur(2px)}
+.shapes i:nth-child(1){width:46vw;height:46vw;left:-16vw;top:8vh}
+.shapes i:nth-child(2){width:34vw;height:34vw;right:-12vw;top:38vh;background:var(--roxo-fundo)}
+.shapes i:nth-child(3){width:52vw;height:52vw;left:22vw;bottom:-24vw;background:var(--roxo-escuro);opacity:.4}
+
+/* ícones */
+.ic{width:1em;height:1em;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.num-ic{width:26px;height:26px;color:#fff;margin-bottom:8px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fact-ic{width:22px;height:22px;color:#fff;margin-bottom:10px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.feat-ic{width:30px;height:30px;color:#fff;margin-bottom:12px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.li-ic{width:18px;height:18px;color:#fff;margin-top:2px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn .ic{width:18px;height:18px;margin-right:8px}
+.nav-links a .ic{width:15px;height:15px;margin-right:6px;vertical-align:-2px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding:12px var(--gutter);
+  background:rgba(120,0,200,.6);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.18);font-size:13px}
+.nav-brand{font-weight:800;letter-spacing:-.02em;text-transform:uppercase;font-size:15px;color:#fff;white-space:nowrap}
+.nav-brand i{color:#F0DCFF;font-style:normal;font-weight:500}
+.nav-links{grid-column:2;display:flex;gap:20px;overflow-x:auto;scrollbar-width:none}
+.nav-links a{color:#F3E9FF;text-decoration:none;white-space:nowrap}
+.nav-links a:hover{color:#fff}
+.nav-cta{grid-column:3;justify-self:end;display:inline-flex;align-items:center;padding:9px 18px;border-radius:999px;background:var(--branco);color:var(--roxo-escuro);font-weight:700;text-decoration:none;white-space:nowrap}
+
+/* hero */
+.hero-event{position:relative;padding:clamp(64px,10vw,110px) var(--gutter) clamp(44px,6vw,70px);text-align:center;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;opacity:.5;filter:saturate(1.1)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:
+  radial-gradient(60% 55% at 50% 30%,rgba(192,64,248,.55),transparent 70%),
+  linear-gradient(180deg,rgba(160,40,240,.5) 0%,rgba(120,0,200,.78) 55%,var(--roxo) 100%)}
+.hero-inner{position:relative;display:grid;justify-items:center}
+.hero-name{font-size:clamp(3.4rem,1.2rem + 12vw,9rem);font-weight:800;line-height:.86;letter-spacing:-.05em;text-transform:uppercase;
+  background:linear-gradient(180deg,#fff 0%,#F0DCFF 60%,#D9A8FF 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 40px rgba(120,0,200,.55))}
+.hero-name i{color:#F0DCFF;-webkit-text-fill-color:#F0DCFF;font-style:normal;font-weight:500;padding:0 .04em}
+.hero-tag{max-width:26ch;margin:18px auto 0;font-size:clamp(1.05rem,1rem + .5vw,1.4rem);color:#fff;font-weight:500}
+.hero-slogan{margin:22px auto 0;font-weight:700;font-style:italic;font-size:clamp(1.05rem,1rem + .7vw,1.5rem);color:#F0DCFF;letter-spacing:-.01em}
+.hero-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 30px;border-radius:999px;background:var(--branco);color:var(--roxo-escuro);font-size:15px;font-weight:700;text-decoration:none;border:0;cursor:pointer;
+  box-shadow:0 10px 30px -10px rgba(112,0,200,.8);transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 36px -12px rgba(112,0,200,.9)}
+.btn-ghost{background:rgba(120,0,200,.45);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.45);backdrop-filter:blur(6px)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1px #fff}
+.logo{display:block;flex:0 0 auto;background:#fff;
+  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+  -webkit-mask-position:center;mask-position:center;
+  -webkit-mask-size:contain;mask-size:contain;
+  -webkit-mask-mode:luminance;mask-mode:luminance}
+.logo-lri{-webkit-mask-image:url("logo-lri.jpg");mask-image:url("logo-lri.jpg");aspect-ratio:1069/1472}
+.logo-dsp{-webkit-mask-image:url("logo-dsp.jpg");mask-image:url("logo-dsp.jpg");aspect-ratio:2248/2680}
+.hero-logos{display:flex;align-items:center;justify-content:center;gap:clamp(14px,3vw,28px);margin-top:34px;margin-bottom:30px}
+.hero-logos .logo{height:clamp(44px,7vw,70px);width:auto}
+.hero-logos span{font-size:clamp(1.3rem,3vw,2rem);color:#F0DCFF;font-weight:500}
+
+/* blocos */
+.sec{padding:clamp(56px,8vw,96px) var(--gutter)}
+.sec-tight{padding:clamp(40px,6vw,72px) var(--gutter)}
+
+/* cabeçalhos e textos */
+.head{display:grid;justify-items:center;gap:16px;text-align:center;margin-bottom:clamp(32px,5vw,56px)}
+.kick{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#F0DCFF}
+.kick::before{content:"";display:inline-block;width:7px;height:7px;margin-right:8px;vertical-align:1px;border-radius:50%;background:#fff}
+.h2{font-size:clamp(2rem,1.3rem + 2.6vw,3.25rem);font-weight:600;line-height:1.05;letter-spacing:-.035em;max-width:16ch;text-wrap:balance;color:#fff}
+.sub{font-size:clamp(1rem,.95rem + .3vw,1.125rem);color:#F3E9FF;max-width:44ch;text-wrap:balance}
+
+/* números */
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.num{display:grid;justify-items:center;align-content:start;gap:4px;padding:22px 14px;border-radius:20px;background:rgba(120,0,200,.5);border:1px solid rgba(255,255,255,.16);text-align:center}
+.num-k{font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#F0DCFF}
+.num-v{font-size:clamp(1.375rem,1.2rem + .6vw,1.75rem);font-weight:700;letter-spacing:-.03em;white-space:nowrap;color:#fff}
+.num-n{font-size:11.5px;color:#F3E9FF;max-width:20ch}
+
+/* vantagens */
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.feat{border-top:2px solid #fff;padding-top:18px}
+.feat h3{font-size:1.125rem;font-weight:600;letter-spacing:-.01em;margin-bottom:8px;color:#fff}
+.feat p{font-size:13.5px;color:#F3E9FF}
+
+/* premiação */
+.prem{position:relative;display:grid;justify-items:center;text-align:center;padding:clamp(30px,5vw,56px) clamp(20px,4vw,48px);border-radius:28px;
+  background:linear-gradient(165deg,rgba(120,0,200,.85),rgba(112,0,200,.6));border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 30px 70px -30px rgba(60,0,120,.9);overflow:hidden}
+.prem::before{content:"";position:absolute;inset:-40% 30% auto;height:70%;background:radial-gradient(closest-side,rgba(192,64,248,.55),transparent);pointer-events:none}
+.prem-ic{position:relative;width:64px;height:64px;color:#fff;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.prem-k{position:relative;margin-top:14px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#F0DCFF}
+.prem-v{position:relative;margin-top:6px;font-size:clamp(3.4rem,2rem + 9vw,7rem);font-weight:800;letter-spacing:-.05em;line-height:.9;color:#fff}
+.prem-n{position:relative;margin-top:8px;font-size:clamp(.95rem,.9rem + .4vw,1.15rem);color:#F3E9FF}
+.prem-list{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:26px 0 0;padding:0;list-style:none}
+.prem-list li{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);font-size:13.5px;font-weight:600;color:#fff}
+.prem-list .ic{width:17px;height:17px}
+
+/* fatos */
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.fact{padding:22px;border-radius:20px;background:rgba(120,0,200,.5);border:1px solid rgba(255,255,255,.16)}
+.fact-k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#F0DCFF;font-weight:600}
+.fact-v{margin-top:6px;font-size:1.05rem;font-weight:600;color:#fff;line-height:1.25}
+.fact-n{margin-top:4px;font-size:12.5px;color:#F3E9FF}
+
+/* modalidades */
+.mod-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.mod-card{position:relative;padding:24px 20px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(160deg,rgba(192,64,248,.45),rgba(120,0,200,.55) 65%);overflow:hidden;transition:transform .25s ease,border-color .25s ease}
+.mod-card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.5)}
+.mod-icon{width:40px;height:40px;color:#fff;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mod-card h3{margin:16px 0 2px;font-size:1.2rem;font-weight:700;letter-spacing:-.02em;text-transform:uppercase;color:#fff}
+.mod-card p{font-size:13px;color:#F3E9FF}
+.mod-line{margin-top:18px;font-size:13.5px;color:#F3E9FF;text-align:center}
+
+/* fotos */
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:32px}
+.photos figure{margin:0;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.2);background:var(--roxo-escuro)}
+.photos img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.photos figure:hover img{transform:scale(1.05)}
+
+/* união */
+.leagues{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.league{padding:26px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:rgba(120,0,200,.5);position:relative;overflow:hidden}
+.league::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#fff}
+.league .logo{height:52px;width:auto;margin-bottom:16px}
+.league h3{font-size:1.1rem;font-weight:700;text-transform:uppercase;letter-spacing:-.01em;color:#fff}
+.league .handle{display:inline-block;margin-top:4px;font-size:12.5px;color:#F0DCFF;font-weight:600;text-decoration:none}
+.league p{margin-top:10px;font-size:13.5px;color:#F3E9FF}
+
+/* patrocinadores */
+.sponsors{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.sponsors span{padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(120,0,200,.45);font-size:13px;font-weight:600;color:#fff;letter-spacing:-.01em;transition:border-color .2s ease}
+.sponsors span:hover{border-color:#fff}
+
+/* inscrição */
+.insc{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,4vw,48px);align-items:start}
+.price{font-size:clamp(3rem,2rem + 5vw,5rem);font-weight:800;letter-spacing:-.05em;line-height:.9;color:#fff}
+.price small{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#F0DCFF;margin-bottom:8px}
+.insc-list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px;font-size:13.5px;color:#F3E9FF}
+.insc-list li{display:flex;gap:10px;align-items:flex-start}
+.form{display:grid;gap:14px;padding:clamp(20px,3vw,30px);border-radius:22px;border:1px solid rgba(255,255,255,.2);background:rgba(120,0,200,.55)}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.form label{display:grid;gap:6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#F0DCFF}
+.form input,.form select,.form textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.28);background:var(--roxo-escuro);color:#fff;font-size:15px;letter-spacing:0;text-transform:none;font-weight:400}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.25)}
+.form .full{grid-column:1/-1}
+.form button{justify-self:start;min-height:52px;padding:0 32px}
+.form-note{font-size:12px;color:#F0DCFF}
+.form-erro{display:none;font-size:13px;color:#FFD1DC}
+.form-ok{display:none;padding:22px;border-radius:22px;border:1px solid rgba(255,255,255,.4);background:rgba(120,0,200,.6);font-size:14px;color:#F3E9FF}
+.form-ok.is-on{display:block}
+.form-ok b{display:block;font-size:1.2rem;color:#fff;margin-bottom:6px}
+.form-ok a{display:inline-block;margin-top:14px;color:#fff;font-weight:600}
+
+/* footer */
+.foot-wrap{padding:44px var(--gutter) 36px;border-top:1px solid rgba(255,255,255,.2)}
+.foot{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+.foot-logos{display:flex;align-items:center;gap:14px}
+.foot-logos .logo{height:36px;width:auto}
+.foot-logos span{color:#F0DCFF;font-size:1.1rem}
+.foot-links{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:#F3E9FF}
+.foot-links a{text-decoration:none;color:#fff}
+.foot-links a:hover{color:#F0DCFF}
+.foot-note{margin-top:22px;font-size:12px;color:#F0DCFF}
+
+/* reveal */
+[data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].is-in{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .feats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mod-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .insc{grid-template-columns:minmax(0,1fr)}
+  .leagues{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:720px){
+  .nav{grid-template-columns:1fr auto}
+  .nav-links{display:none}
+  .nav-cta{grid-column:2}
+  .facts{grid-template-columns:minmax(0,1fr)}
+  .feats{grid-template-columns:minmax(0,1fr)}
+  .photos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .photos figure:last-child{display:none}
+  .form-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-logos img{height:42px}
+}
+@media (prefers-reduced-motion:reduce){
+  [data-reveal]{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* fundo da inscrição (foto do staff) */
+.sec-bg{position:relative;overflow:hidden;isolation:isolate}
+.sec-bg-img{position:absolute;inset:0;z-index:-1;pointer-events:none;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 14%,#000 86%,transparent 100%);
+  mask-image:linear-gradient(180deg,transparent 0%,#000 14%,#000 86%,transparent 100%)}
+.sec-bg-img img{width:100%;height:100%;object-fit:cover;object-position:50% 26%;opacity:.5;filter:saturate(1.1)}
+.sec-bg-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(160,40,240,.45),rgba(120,0,200,.72))}
+/* staff */
+.staff-card{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(20px,4vw,44px);align-items:center;
+  background:rgba(120,0,200,.45);border:1px solid rgba(255,255,255,.2);border-radius:22px;padding:clamp(14px,2.2vw,22px)}
+.staff-photo{margin:0;border-radius:16px;overflow:hidden;background:#fff}
+.staff-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%}
+.staff-txt{display:grid;gap:14px;justify-items:start;padding:clamp(4px,1.5vw,18px) clamp(4px,1.5vw,18px) clamp(4px,1.5vw,18px) 0}
+@media(max-width:760px){.staff-card{grid-template-columns:1fr}.staff-txt{padding:0 6px 10px}}
+</style>
+</head>
+<body data-palette="oceano">
+
+<div class="shapes" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2c2.8.3 5 2.6 5 5.8"/></symbol>
+  <symbol id="i-athlete" viewBox="0 0 24 24"><circle cx="13" cy="4.5" r="2.2"/><path d="M11 8l-2 5 3 2 1 5M11 8l4 2 3-1M9 13l-3 3"/></symbol>
+  <symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 3c3 4 6 6 6 10a6 6 0 0 1-12 0c0-2 1-3.5 2.5-5 .5 1.5 1.5 2 2.5 2 0-3 .5-5 1-7z"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0V4z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3M12 13v4M9 20h6M10 17h4"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 1 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V8z"/><path d="M14 6v12"/></symbol>
+  <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M4 10v4l12 5V5L4 10z"/><path d="M16 8a4 4 0 0 1 0 8M7 14v4a2 2 0 0 0 4 0v-2"/></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M8 21h8M12 18v3M8 3l4 3 4-3"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.4"/></symbol>
+  <symbol id="i-live" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.5"/><path d="M7.5 7.5a6.4 6.4 0 0 0 0 9M16.5 7.5a6.4 6.4 0 0 1 0 9M4.5 4.5a10.6 10.6 0 0 0 0 15M19.5 4.5a10.6 10.6 0 0 1 0 15"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z"/></symbol>
+  <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5M6 6l3.5 3.5M14.5 14.5L18 18M18 6l-3.5 3.5M9.5 14.5L6 18"/></symbol>
+  <symbol id="i-volley" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18M3 12c3-2.5 15-2.5 18 0M3 12c3 2.5 15 2.5 18 0"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.5 9L12 5l9.5 4L12 13 2.5 9z"/><path d="M6 11v4c0 1.7 2.7 3 6 3s6-1.3 6-3v-4M21 9.5V15"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8L12 3.5z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.4-3 8-7 9-4-1-7-4.6-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-medal" viewBox="0 0 24 24"><circle cx="12" cy="15" r="5.5"/><path d="M8.5 10L6 3h4l2 5M15.5 10L18 3h-4l-2 5"/></symbol>
+</svg>
+
+<nav class="nav">
+  <span class="nav-brand">RIVAIS <i>×</i> DSP</span>
+  <div class="nav-links">
+    <a href="#premiacao"><svg class="ic"><use href="#i-trophy"/></svg>Premiação</a>
+    <a href="#evento"><svg class="ic"><use href="#i-calendar"/></svg>O evento</a>
+    <a href="#modalidades"><svg class="ic"><use href="#i-ball"/></svg>Modalidades</a>
+    <a href="#uniao"><svg class="ic"><use href="#i-star"/></svg>A união</a>
+  </div>
+  <a class="nav-cta" href="#inscricao">Inscrever</a>
+</nav>
+
+<header class="hero-event" id="topo">
+  <div class="hero-bg" aria-hidden="true"><img src="hero.jpg" width="1024" height="1536" alt=""></div>
+  <div class="wrap hero-inner">
+    <div class="hero-logos">
+      <span class="logo logo-lri" role="img" aria-label="Liga Rivais Interescolares"></span>
+      <span>×</span>
+      <span class="logo logo-dsp" role="img" aria-label="Supercopa Desimpedidos"></span>
+    </div>
+    <h1 class="hero-name">RIVAIS <i>×</i> DSP</h1>
+    <p class="hero-slogan">A união que vai marcar gerações!</p>
+    <div class="hero-actions">
+      <a class="btn" href="#inscricao"><svg class="ic"><use href="#i-ticket"/></svg>Fazer inscrição</a>
+      <a class="btn btn-ghost" href="#premiacao"><svg class="ic"><use href="#i-trophy"/></svg>Ver premiação</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="sec-tight" id="premiacao">
+  <div class="wrap">
+    <div class="prem" data-reveal>
+      <svg class="prem-ic"><use href="#i-trophy"/></svg>
+      <p class="prem-k">Premiação</p>
+      <p class="prem-v">R$ 12 mil</p>
+      <p class="prem-n">em prêmios para as equipes campeãs</p>
+      <ul class="prem-list">
+        <li><svg class="ic"><use href="#i-trophy"/></svg>Troféu</li>
+        <li><svg class="ic"><use href="#i-medal"/></svg>Medalha</li>
+        <li><svg class="ic"><use href="#i-cap"/></svg>Bolsa para destaques</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="evento">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <p class="kick">O evento</p>
+      <h2 class="h2">Duas ligas. Juntas em um só evento.</h2>
+      <p class="sub">A Liga Rivais e a Supercopa Desimpedidos juntas no maior evento esportivo de Parauapebas.</p>
+    </div>
+
+    <div class="nums" data-reveal>
+      <div class="num">
+        <svg class="num-ic"><use href="#i-team"/></svg>
+        <span class="num-k">Equipes</span>
+        <span class="num-v">+40</span>
+        <span class="num-n">Futsal 20+, vôlei 10+</span>
+      </div>
+      <div class="num">
+        <svg class="num-ic"><use href="#i-athlete"/></svg>
+        <span class="num-k">Atletas</span>
+        <span class="num-v">+600</span>
+        <span class="num-n">Em quadra</span>
+      </div>
+      <div class="num">
+        <svg class="num-ic"><use href="#i-fire"/></svg>
+        <span class="num-k">Abertura</span>
+        <span class="num-v">+1.500</span>
+        <span class="num-n">Na noite de abertura</span>
+      </div>
+      <div class="num">
+        <svg class="num-ic"><use href="#i-trophy"/></svg>
+        <span class="num-k">Premiação</span>
+        <span class="num-v">R$ 12 mil</span>
+        <span class="num-n">Troféus, medalhas e bolsas</span>
+      </div>
+    </div>
+
+    <div class="facts" data-reveal>
+      <div class="fact">
+        <svg class="fact-ic"><use href="#i-calendar"/></svg>
+        <p class="fact-k">Data</p>
+        <p class="fact-v">19, 20 e 21 · 26, 27 e 28 de fevereiro</p>
+        <p class="fact-n">Dois fins de semana de jogos em 2027</p>
+      </div>
+      <div class="fact">
+        <svg class="fact-ic"><use href="#i-pin"/></svg>
+        <p class="fact-k">Local</p>
+        <p class="fact-v">Ginásio Islander Sousa</p>
+        <p class="fact-n">Parauapebas · Pará</p>
+      </div>
+      <div class="fact">
+        <svg class="fact-ic"><use href="#i-ticket"/></svg>
+        <p class="fact-k">Inscrição</p>
+        <p class="fact-v">R$ 350,00 por equipe</p>
+        <p class="fact-n">Em qualquer uma das quatro modalidades</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-tight" id="modalidades">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <p class="kick">Modalidades</p>
+      <h2 class="h2">Quatro disputas, uma só arena</h2>
+    </div>
+
+    <div class="mod-grid" data-reveal>
+      <article class="mod-card">
+        <svg class="mod-icon"><use href="#i-ball"/></svg>
+        <h3>Futsal</h3>
+        <p>Masculino</p>
+      </article>
+      <article class="mod-card">
+        <svg class="mod-icon"><use href="#i-ball"/></svg>
+        <h3>Futsal</h3>
+        <p>Feminino</p>
+      </article>
+      <article class="mod-card">
+        <svg class="mod-icon"><use href="#i-volley"/></svg>
+        <h3>Voleibol</h3>
+        <p>Masculino</p>
+      </article>
+      <article class="mod-card">
+        <svg class="mod-icon"><use href="#i-volley"/></svg>
+        <h3>Voleibol</h3>
+        <p>Feminino</p>
+      </article>
+    </div>
+    <p class="mod-line" data-reveal><svg class="ic" style="vertical-align:-3px;margin-right:6px"><use href="#i-cap"/></svg>Sub-18 e Universitária · escolas, instituições e universidades</p>
+  </div>
+</section>
+
+<section class="sec" id="oferece">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <p class="kick">O que o evento oferece</p>
+      <h2 class="h2">Muito mais que jogos</h2>
+    </div>
+
+    <div class="feats" data-reveal>
+      <div class="feat">
+        <svg class="feat-ic"><use href="#i-megaphone"/></svg>
+        <h3>Alcance nas redes</h3>
+        <p>Mais de 2 milhões de visualizações no TikTok.</p>
+      </div>
+      <div class="feat">
+        <svg class="feat-ic"><use href="#i-tv"/></svg>
+        <h3>TV e rádio</h3>
+        <p>TV Correio, Bola na Rede, TV Liberal e Rádio Arara Azul.</p>
+      </div>
+      <div class="feat">
+        <svg class="feat-ic"><use href="#i-camera"/></svg>
+        <h3>Cobertura fotográfica</h3>
+        <p>Fotógrafos no evento e sessão de fotos para as ganhadoras.</p>
+      </div>
+      <div class="feat">
+        <svg class="feat-ic"><use href="#i-live"/></svg>
+        <h3>Transmissão ao vivo</h3>
+        <p>Jogos ao vivo, com narração e cobertura nas redes.</p>
+      </div>
+      <div class="feat">
+        <svg class="feat-ic"><use href="#i-trophy"/></svg>
+        <h3>Premiação</h3>
+        <p>Troféu, medalha, bolsa para destaques e R$ 12 mil.</p>
+      </div>
+      <div class="feat">
+        <svg class="feat-ic"><use href="#i-sparkles"/></svg>
+        <h3>Mega abertura</h3>
+        <p>Fogos, iluminação, som, dança e entrada de cada equipe.</p>
+      </div>
+    </div>
+
+    <div class="photos" data-reveal>
+      <figure><img src="portico.jpg" width="1448" height="1086" alt="Pórtico de entrada do evento com as logos das duas ligas" loading="lazy"></figure>
+      <figure><img src="atletas.jpg" width="2750" height="4160" alt="Atletas na arquibancada do ginásio" loading="lazy"></figure>
+      <figure><img src="trofeu.jpg" width="1086" height="1448" alt="Troféu do evento RIVAIS × DSP" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec-tight" id="uniao">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <p class="kick">A união</p>
+      <h2 class="h2">Duas histórias, um só palco</h2>
+    </div>
+
+    <div class="leagues" data-reveal>
+      <article class="league">
+        <span class="logo logo-lri" role="img" aria-label="Liga Rivais Interescolares"></span>
+        <h3>Liga Rivais Interescolares</h3>
+        <a class="handle" href="https://instagram.com/ligarivais" target="_blank" rel="noopener">@ligarivais</a>
+        <p>O maior evento esportivo interescolar de Parauapebas.</p>
+      </article>
+      <article class="league">
+        <span class="logo logo-dsp" role="img" aria-label="Supercopa Desimpedidos"></span>
+        <h3>Supercopa Desimpedidos</h3>
+        <a class="handle" href="https://instagram.com/dspsupercopa" target="_blank" rel="noopener">@dspsupercopa</a>
+        <p>O maior evento esportivo universitário de Parauapebas.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec-tight" id="patrocinadores">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <p class="kick">Patrocinadores e apoiadores</p>
+      <h2 class="h2">Quem faz essa história acontecer</h2>
+    </div>
+    <div class="sponsors" data-reveal>
+      <span>MR Eventos</span><span>G5</span><span>Francisco Distribuidora</span><span>Wolf Performance</span><span>H2 Projetos Visuais</span><span>Laruz Comunicação Visual</span><span>Moraes Marketing Digital</span><span>Dinâmica Soluções Digitais</span><span>@xpresso Comunicação Visual</span><span>Alicerce Construções</span><span>NG Nunes Group</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec-tight" id="staff">
+  <div class="wrap">
+    <div class="staff-card" data-reveal>
+      <figure class="staff-photo"><img src="staff-equipe.jpg" width="1024" height="1536" alt="Equipe STAFF do RIVAIS × DSP 2026" loading="lazy"></figure>
+      <div class="staff-txt">
+        <p class="kick">Organização</p>
+        <h2 class="h2">Equipe STAFF</h2>
+        <p class="sub">A equipe que organiza o RIVAIS × DSP 2026 está pronta para receber as equipes no Ginásio Islander Sousa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-bg" id="inscricao">
+  <div class="sec-bg-img" aria-hidden="true"><img src="staff.jpg" width="1170" height="1463" alt=""></div>
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <p class="kick">Inscrição</p>
+      <h2 class="h2">Garanta a vaga da sua equipe</h2>
+      <p class="sub">Preencha o formulário e a organização confirma a inscrição pelo WhatsApp.</p>
+    </div>
+
+    <div class="insc" data-reveal>
+      <div>
+        <p class="price"><small>Taxa de inscrição</small>R$ 350,00</p>
+        <ul class="insc-list">
+          <li><svg class="li-ic"><use href="#i-ball"/></svg>Qualquer uma das quatro modalidades</li>
+          <li><svg class="li-ic"><use href="#i-cap"/></svg>Sub-18 ou Universitária</li>
+          <li><svg class="li-ic"><use href="#i-megaphone"/></svg>Divulgação da equipe nas redes do evento</li>
+          <li><svg class="li-ic"><use href="#i-sparkles"/></svg>Participação na mega abertura</li>
+        </ul>
+        <p style="margin-top:20px"><a class="btn btn-ghost" href="https://wa.me/5594981776862?text=Ol%C3%A1!%20Quero%20inscrever%20uma%20equipe%20no%20RIVAIS%20%C3%97%20DSP%202026" target="_blank" rel="noopener"><svg class="ic"><use href="#i-chat"/></svg>Falar no WhatsApp</a></p>
+      </div>
+
+      <form class="form" id="form-inscricao" novalidate>
+        <div class="form-grid">
+          <label>Nome do responsável<input name="nome" required autocomplete="name"></label>
+          <label>Nome da equipe<input name="equipe" required></label>
+          <label>Modalidade
+            <select name="modalidade" required>
+              <option value="">Escolha</option>
+              <option>Futsal masculino</option>
+              <option>Futsal feminino</option>
+              <option>Voleibol masculino</option>
+              <option>Voleibol feminino</option>
+            </select>
+          </label>
+          <label>Categoria
+            <select name="categoria" required>
+              <option value="">Escolha</option>
+              <option>Sub-18</option>
+              <option>Universitária</option>
+            </select>
+          </label>
+          <label>Instituição, escola ou faculdade<input name="instituicao" required></label>
+          <label>WhatsApp<input name="whatsapp" inputmode="tel" placeholder="(94) 9 9999-9999" required></label>
+        </div>
+        <button class="btn" type="submit"><svg class="ic"><use href="#i-check"/></svg>Enviar inscrição</button>
+        <p class="form-note">Ao enviar, seus dados vão para a organização do evento, que confirma a inscrição pelo WhatsApp.</p>
+        <p class="form-erro" id="form-erro" role="alert"></p>
+      </form>
+
+      <div class="form-ok" id="form-ok" role="status">
+        <b>Inscrição recebida!</b>
+        A organização do RIVAIS × DSP 2026 vai chamar você no WhatsApp para confirmar a vaga e o pagamento da taxa de R$ 350,00.
+        <a id="wa-link" href="https://wa.me/5594981776862" target="_blank" rel="noopener">Adiantar a conversa no WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot-wrap">
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-logos">
+        <span class="logo logo-lri" role="img" aria-label="Liga Rivais Interescolares"></span>
+        <span>×</span>
+        <span class="logo logo-dsp" role="img" aria-label="Supercopa Desimpedidos"></span>
+      </div>
+      <div class="foot-links">
+        <a href="https://instagram.com/ligarivais" target="_blank" rel="noopener">@ligarivais</a>
+        <a href="https://instagram.com/dspsupercopa" target="_blank" rel="noopener">@dspsupercopa</a>
+        <a href="https://wa.me/5594981776862" target="_blank" rel="noopener">(94) 98177-6862</a>
+      </div>
+    </div>
+    <p class="foot-note">RIVAIS × DSP 2026 · 19 a 28 de fevereiro de 2027 · Ginásio Islander Sousa · Parauapebas, PA</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els = document.querySelectorAll('[data-reveal]');
+  if (!('IntersectionObserver' in window)) { els.forEach(function(e){e.classList.add('is-in')}); return; }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('is-in'); io.unobserve(en.target); } });
+  }, {rootMargin:'0px 0px -8% 0px', threshold:.08});
+  els.forEach(function(e){ io.observe(e); });
+
+  var form = document.getElementById('form-inscricao');
+  var ok = document.getElementById('form-ok');
+  var wa = document.getElementById('wa-link');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var data = {};
+    new FormData(form).forEach(function(v,k){ data[k] = String(v).trim(); });
+    if(!data.nome || !data.equipe || !data.modalidade || !data.categoria || !data.instituicao || !data.whatsapp){
+      form.querySelectorAll('[required]').forEach(function(f){ if(!f.value.trim()) f.style.borderColor = '#FFD1DC'; });
+      return;
+    }
+    var msg = 'Olá! Quero inscrever a equipe ' + data.equipe + ' no RIVAIS × DSP 2026.\n'
+      + 'Modalidade: ' + data.modalidade + '\n'
+      + 'Categoria: ' + data.categoria + '\n'
+      + 'Instituição: ' + data.instituicao + '\n'
+      + 'Responsável: ' + data.nome + '\n'
+      + 'WhatsApp: ' + data.whatsapp;
+    wa.href = 'https://wa.me/5594981776862?text=' + encodeURIComponent(msg);
+    var btn = form.querySelector('button[type=submit]');
+    btn.disabled = true;
+    btn.textContent = 'Enviando...';
+    form.style.display = 'none';
+    ok.classList.add('is-on');
+    ok.scrollIntoView({behavior:'smooth', block:'center'});
+    window.open(wa.href, '_blank');
+  });
+})();
+</script>
+</body>
+</html>
